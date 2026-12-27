@@ -98,3 +98,10 @@ const subtract = function(a, b) {     // function assignment
 
 let result3 = subtract(10, 10);      // function calling and storing the returned value
 console.log(result3);
+
+// function printing_details(){
+//     console.log("My name is Ayush Raj");
+//     console.log("I am 19 years old");
+//     console.log("I am B.Tech CSE Student");
+// }
+// printing_details();
