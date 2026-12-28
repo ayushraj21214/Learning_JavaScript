@@ -9,7 +9,7 @@ console.log(num);
 
 // let
 let number = 19;
-number = 20; //age got updated
+number = 20; //number got updated
 console.log(age);
 
 // let number = 30;  // redefinition/redeclaration is not allowed in let in same scope
@@ -18,7 +18,7 @@ console.log(age);
 const pi = 3.14;
 console.log(pi);
 // pi = 3.1315; // we can't reassign a new value to const variable 
-// const pi // const must be initialised hen declared
+// const pi // const must be initialised when declared
 
 // Declaration vs Initialisation vs Assignment
 let marks; // Declaration
